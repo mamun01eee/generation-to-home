@@ -53,5 +53,5 @@ The single-line journey of electricity: generation → primary transmission → 
 - All electrical projects: https://github.com/mamun01eee/electrical-projects
 - Live portfolio: https://mamun01eee.github.io/abdullah-al-mamun-portfolio/
 - GitHub profile: https://github.com/mamun01eee
-- LinkedIn: https://www.linkedin.com/in/abdullah-al-mamun-842561458
+- LinkedIn: https://www.linkedin.com/in/mamun01eee/
 - Email: mamun01eee@gmail.com
